@@ -70,3 +70,9 @@ Risk Level: Critical
 * Firewall Administration
 * Security Reporting
 
+## Acknowledgment
+
+This project was completed as part of a hands-on cybersecurity lab on TryHackMe.
+
+The lab environment, scenarios, and learning materials were provided by TryHackMe. This repository contains my personal notes, analysis, and learning outcomes developed during the exercise.
+
