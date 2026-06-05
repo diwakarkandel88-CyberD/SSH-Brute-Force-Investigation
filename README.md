@@ -50,6 +50,7 @@ Risk Level: Critical
 
 ## Containment Actions
 
+  ![Image Alt](image_url)(https://github.com/diwakarkandel88-CyberD/SSH-Brute-Force-Investigation/blob/1a4822010e96fa5fef0d1c14a771642ccb8ce183/Screenshot%202026-06-05%20145250.png)
 * Blocked the malicious IP address.
 * Escalated the incident for further review.
 * Recommended credential verification.
